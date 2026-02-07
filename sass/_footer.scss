@@ -1,0 +1,33 @@
+footer{
+    padding:79px 120px ;
+    display: flex;
+    justify-content: space-between;
+   
+    p{
+        font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+
+    }
+    h2{
+        font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 25px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 37.5px;
+letter-spacing: 0.22px;
+
+    }
+    .logo{
+        .fs{
+            display: flex;
+            gap: 35px;
+            align-items: center;
+        }
+    }
+}

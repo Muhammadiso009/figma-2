@@ -1,0 +1,386 @@
+section{
+    padding: 100px 120px;
+    .uchlik{
+        display: flex;
+        align-items: center;
+       .box{
+        text-align: center;
+        padding:75px 41px ;
+        background: none;
+        h1{
+            font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 25px;
+color: rgba(41, 47, 54, 1);
+line-height: 39px;
+letter-spacing: 0.22px;
+text-align: center;
+
+        }
+        p{
+            font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+text-align: center;
+
+        }
+        button{
+            padding: 20px 98px;
+            background: none;
+            border: none;
+            .img{
+                display: flex;
+                align-items: center;
+                gap:6px ;
+                h6{
+                    font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 27px;
+letter-spacing: 0.36px;
+text-align: center;
+
+                }
+            }
+        }
+       }
+    }
+    .ikkilik{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        .tex{
+            h1{
+                font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 50px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 65px;
+letter-spacing: 0.22px;
+
+            }
+            h6{
+                font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color:rgba(255, 255, 255, 1) ;
+line-height: 27px;
+letter-spacing: 0.72px;
+
+            }
+            p{
+                font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 32px;
+letter-spacing: 0.22px;
+
+            }
+            .tel{
+                display: flex;
+                align-items: center;
+                gap:7px ;
+                .us{
+                    p{
+                        font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+
+                    }
+                }
+            }
+            .b2{
+                border-radius: 18px;
+                padding:21px 40px ;
+                background: rgba(41, 47, 54, 1);
+border: 2px solid rgba(41, 47, 54, 1);
+border: none;
+            }
+        }
+    }
+    .box{
+        border-radius: 70px;
+        padding: 103px 50px;
+        background: rgba(244, 240, 236, 1);
+.h1{
+    text-align: center;
+    h1{
+        font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 45px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 58.5px;
+letter-spacing: 0.22px;
+text-align: center;
+
+    }
+}
+.uchlik2{
+    display: flex;
+    align-items: center;
+   gap: 17px;
+   justify-content: center;
+    .div{
+        border-radius: 30px;
+        background: rgba(255, 255, 255, 1);
+padding:49px 35px ;
+p{
+    font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 30px;
+letter-spacing: 0.22px;
+
+}
+.img{
+    display: flex;
+    align-items: center;
+    gap:7px ;
+    .usa{
+        h2{
+            font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 25px;
+color: rgba(41, 47, 54, 1);
+line-height: 37.5px;
+letter-spacing: 0.22px;
+
+        }
+        p{
+            font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 27px;
+letter-spacing: 0.22px;
+
+        }
+    }
+}
+    }
+}
+    }
+    .imgs{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+}
+.section2{
+ padding: 20px 120px;
+    .tex{
+        text-align: center;
+        h1{
+            font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 47px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 62.4px;
+letter-spacing: 0.22px;
+text-align: center;
+
+        }
+        p{
+            font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color: rgba(77, 80, 83, 1);
+line-height: 33px;
+letter-spacing: 0.22px;
+text-align: center;
+
+        }
+    }
+    .imges{
+        display: grid;
+        grid-template-columns: (2fr 2fr);
+        gap: 30px;
+.texs{
+    display: flex;
+    align-items: center;
+gap: 230px;
+.mtn{
+    h2{
+        font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+color: rgba(41, 47, 54, 1);
+line-height: 37.5px;
+letter-spacing: 0.22px;
+
+    }
+    p{
+        font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+
+    }
+}
+}
+
+    }
+ 
+}
+   .gold{
+        width: 100%;
+        background: rgba(244, 240, 236, 1);
+padding:150px 120px;
+display: flex;
+align-items: center;
+justify-content: space-between;
+.of{
+    h1{
+        font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 85px;
+color:rgba(205, 162, 116, 1) ;
+line-height: 127.5px;
+letter-spacing: 1.7px;
+text-align: center;
+
+    }
+    p{
+        font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+text-align: center;
+
+    }
+}
+    }
+.section3{
+    padding: 20px 120px;
+.centr{
+    text-align: center;
+    h1{
+        font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 48px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 62.4px;
+letter-spacing: 0.22px;
+text-align: center;
+
+    }
+    p{
+        font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(77, 80, 83, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+text-align: center;
+
+    }
+}
+.boxlar,.boxlar2{
+   display: flex;
+
+gap: 20px;
+    .bolm{
+        border-radius: 62px;
+        padding: 21px 21px;
+       width: 387px;
+        border: 1px solid rgba(231, 231, 231, 1);
+        .rsm{
+            display: flex;
+            align-items: center;
+            gap: 149px;
+        }
+        h1{
+            font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 25px;
+color:rgba(41, 47, 54, 1) ;
+line-height: 35px;
+letter-spacing: 0.5px;
+
+        }
+    }
+}
+
+.join{
+    border-radius: 70px;
+    background: rgba(41, 47, 54, 1);
+padding: 100px 333px;
+text-align: center;
+h1{
+    font-family: DM Serif Display;
+font-weight: 400;
+font-style: Regular;
+font-size: 50px;
+color:rgba(255, 255, 255, 1) ;
+line-height: 75px;
+letter-spacing: 0.22px;
+text-align: center;
+
+}
+p{
+   font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 22px;
+color:rgba(255, 255, 255, 1) ;
+line-height: 33px;
+letter-spacing: 0.22px;
+text-align: center;
+ 
+}
+h6{
+    font-family: Jost;
+font-weight: 400;
+font-style: Regular;
+font-size: 18px;
+color: rgba(255, 255, 255, 1);
+line-height: 27px;
+letter-spacing: 0.22px;
+text-align: center;
+
+}
+.bb{
+    padding: 21px 40px;
+    text-align: center;
+    border-radius: 18px;
+    background: rgba(205, 162, 116, 1);
+border: 2px solid rgba(205, 162, 116, 1);
+box-shadow: 1px 0px 18px 0px rgba(0, 0, 0, 0.2);
+border: none;
+}
+}
+
+}

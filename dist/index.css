@@ -1,0 +1,470 @@
+nav {
+  display: flex;
+  align-items: center;
+  padding: 38px 164px;
+  justify-content: space-between;
+}
+nav .linklar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+nav .linklar a:hover {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 19px;
+  color: rgb(205, 162, 116);
+  line-height: 30px;
+  letter-spacing: 0.4px;
+  padding: 0px 0px;
+}
+nav .linklar a {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 19px;
+  color: rgb(41, 47, 54);
+  line-height: 30px;
+  letter-spacing: 0.4px;
+}
+
+header {
+  background-image: url("../imglar/IMAGE (14).png");
+  background-size: cover;
+  background-repeat: repeat;
+  background-position: center;
+  padding: 195px 120px;
+  height: 831px;
+}
+header .let h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 80px;
+  color: rgb(41, 47, 54);
+  line-height: 96px;
+  letter-spacing: 0.22px;
+}
+header .let p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+}
+header .let button {
+  border-radius: 18px;
+  padding: 22px 40px;
+  border: none;
+  background: rgb(41, 47, 54);
+}
+header .let h2 {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: rgb(255, 255, 255);
+  line-height: 27px;
+  letter-spacing: 0.72px;
+}
+
+section {
+  padding: 100px 120px;
+}
+section .uchlik {
+  display: flex;
+  align-items: center;
+}
+section .uchlik .box {
+  text-align: center;
+  padding: 75px 41px;
+  background: none;
+}
+section .uchlik .box h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  color: rgb(41, 47, 54);
+  line-height: 39px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+section .uchlik .box p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+section .uchlik .box button {
+  padding: 20px 98px;
+  background: none;
+  border: none;
+}
+section .uchlik .box button .img {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+section .uchlik .box button .img h6 {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: rgb(77, 80, 83);
+  line-height: 27px;
+  letter-spacing: 0.36px;
+  text-align: center;
+}
+section .ikkilik {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+section .ikkilik .tex h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 50px;
+  color: rgb(41, 47, 54);
+  line-height: 65px;
+  letter-spacing: 0.22px;
+}
+section .ikkilik .tex h6 {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: rgb(255, 255, 255);
+  line-height: 27px;
+  letter-spacing: 0.72px;
+}
+section .ikkilik .tex p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 32px;
+  letter-spacing: 0.22px;
+}
+section .ikkilik .tex .tel {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+section .ikkilik .tex .tel .us p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+}
+section .ikkilik .tex .b2 {
+  border-radius: 18px;
+  padding: 21px 40px;
+  background: rgb(41, 47, 54);
+  border: 2px solid rgb(41, 47, 54);
+  border: none;
+}
+section .box {
+  border-radius: 70px;
+  padding: 103px 50px;
+  background: rgb(244, 240, 236);
+}
+section .box .h1 {
+  text-align: center;
+}
+section .box .h1 h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 45px;
+  color: rgb(41, 47, 54);
+  line-height: 58.5px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+section .box .uchlik2 {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  justify-content: center;
+}
+section .box .uchlik2 .div {
+  border-radius: 30px;
+  background: rgb(255, 255, 255);
+  padding: 49px 35px;
+}
+section .box .uchlik2 .div p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 20px;
+  color: rgb(77, 80, 83);
+  line-height: 30px;
+  letter-spacing: 0.22px;
+}
+section .box .uchlik2 .div .img {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+section .box .uchlik2 .div .img .usa h2 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  color: rgb(41, 47, 54);
+  line-height: 37.5px;
+  letter-spacing: 0.22px;
+}
+section .box .uchlik2 .div .img .usa p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: rgb(77, 80, 83);
+  line-height: 27px;
+  letter-spacing: 0.22px;
+}
+section .imgs {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.section2 {
+  padding: 20px 120px;
+}
+.section2 .tex {
+  text-align: center;
+}
+.section2 .tex h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 47px;
+  color: rgb(41, 47, 54);
+  line-height: 62.4px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section2 .tex p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section2 .imges {
+  display: grid;
+  grid-template-columns: 2fr 2fr;
+  gap: 30px;
+}
+.section2 .imges .texs {
+  display: flex;
+  align-items: center;
+  gap: 230px;
+}
+.section2 .imges .texs .mtn h2 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 24px;
+  color: rgb(41, 47, 54);
+  line-height: 37.5px;
+  letter-spacing: 0.22px;
+}
+.section2 .imges .texs .mtn p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+}
+
+.gold {
+  width: 100%;
+  background: rgb(244, 240, 236);
+  padding: 150px 120px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.gold .of h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 85px;
+  color: rgb(205, 162, 116);
+  line-height: 127.5px;
+  letter-spacing: 1.7px;
+  text-align: center;
+}
+.gold .of p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+
+.section3 {
+  padding: 20px 120px;
+}
+.section3 .centr {
+  text-align: center;
+}
+.section3 .centr h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 48px;
+  color: rgb(41, 47, 54);
+  line-height: 62.4px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section3 .centr p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section3 .boxlar, .section3 .boxlar2 {
+  display: flex;
+  gap: 20px;
+}
+.section3 .boxlar .bolm, .section3 .boxlar2 .bolm {
+  border-radius: 62px;
+  padding: 21px 21px;
+  width: 387px;
+  border: 1px solid rgb(231, 231, 231);
+}
+.section3 .boxlar .bolm .rsm, .section3 .boxlar2 .bolm .rsm {
+  display: flex;
+  align-items: center;
+  gap: 149px;
+}
+.section3 .boxlar .bolm h1, .section3 .boxlar2 .bolm h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  color: rgb(41, 47, 54);
+  line-height: 35px;
+  letter-spacing: 0.5px;
+}
+.section3 .join {
+  border-radius: 70px;
+  background: rgb(41, 47, 54);
+  padding: 100px 333px;
+  text-align: center;
+}
+.section3 .join h1 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 50px;
+  color: rgb(255, 255, 255);
+  line-height: 75px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section3 .join p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(255, 255, 255);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section3 .join h6 {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 18px;
+  color: rgb(255, 255, 255);
+  line-height: 27px;
+  letter-spacing: 0.22px;
+  text-align: center;
+}
+.section3 .join .bb {
+  padding: 21px 40px;
+  text-align: center;
+  border-radius: 18px;
+  background: rgb(205, 162, 116);
+  border: 2px solid rgb(205, 162, 116);
+  box-shadow: 1px 0px 18px 0px rgba(0, 0, 0, 0.2);
+  border: none;
+}
+
+footer {
+  padding: 79px 120px;
+  display: flex;
+  justify-content: space-between;
+}
+footer p {
+  font-family: Jost;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 22px;
+  color: rgb(77, 80, 83);
+  line-height: 33px;
+  letter-spacing: 0.22px;
+}
+footer h2 {
+  font-family: DM Serif Display;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 25px;
+  color: rgb(41, 47, 54);
+  line-height: 37.5px;
+  letter-spacing: 0.22px;
+}
+footer .logo .fs {
+  display: flex;
+  gap: 35px;
+  align-items: center;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  width: 100%;
+  background: rgb(255, 255, 255);
+}
+
+a {
+  text-decoration: none;
+}
+
+/*# sourceMappingURL=index.css.map */
